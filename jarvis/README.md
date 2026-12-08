@@ -20,7 +20,7 @@ Open http://localhost:3000. Tap the orb (or press Space) to talk, tap again to s
 | Conversation | Groq `openai/gpt-oss-120b` | Tested |
 | Speech-to-text | Groq `whisper-large-v3-turbo` | Tested |
 | Memory (preferences + recent conversation) | `data/memory.json` | Tested |
-| Voice output | Fish Audio, voice `FISH_VOICE_ID` | Needs `FISH_API_KEY`; falls back to the browser's voice |
+| Voice output | Fish Audio, voice `FISH_VOICE_ID` | Tested; falls back to the browser's voice if unavailable |
 | Market data, news, web research, Discord alerts, computer control | — | Not connected; JARVIS says so instead of inventing data |
 
 The Systems panel in the UI shows each integration's live status (`/api/status` makes a real authenticated call for each configured one).

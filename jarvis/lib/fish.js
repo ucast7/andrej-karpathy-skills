@@ -12,9 +12,9 @@ export async function speak(text) {
   return Buffer.from(await res.arrayBuffer());
 }
 
-// Cheapest authenticated call: reads the account's wallet credit.
+// Cheap authenticated call (needs no extra key scope): lists the account's own voices.
 export async function ping() {
-  const res = await fetch('https://api.fish.audio/wallet/self/api-credit', {
+  const res = await fetch('https://api.fish.audio/model?self=true&page_size=1', {
     headers: { Authorization: `Bearer ${key()}` },
   });
   if (!res.ok) throw new Error(`Fish Audio ${res.status}`);
