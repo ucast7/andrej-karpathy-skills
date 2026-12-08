@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>J.A.R.V.I.S.</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="top" id="top">
+      <div class="brand">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.6" stroke-dasharray="40 8"/><circle cx="12" cy="12" r="3.2" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+        <span>J.A.R.V.I.S.</span>
+      </div>
+      <span class="badge" id="badge">CONNECTING</span>
+    </header>
+
+    <section class="core">
+      <button class="orb" id="orb" data-state="idle" aria-label="Tap to speak">
+        <span class="ring r3"></span>
+        <span class="ring r2"></span>
+        <span class="ring r1"></span>
+        <span class="arc a1"></span>
+        <span class="arc a2"></span>
+        <span class="center">
+          <svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path d="M4 10v4M7.5 8v8M11 5v14M14.5 8v8M18 10v4" stroke="#050505" stroke-width="1.8" stroke-linecap="round"/></svg>
+        </span>
+      </button>
+      <h1>JARVIS</h1>
+      <p class="status" id="status">INITIALIZING</p>
+    </section>
+
+    <section class="console" id="console">
+      <div class="log" id="log"></div>
+      <form class="input" id="form" autocomplete="off">
+        <input id="text" placeholder="Type a command, or tap the orb to speak" aria-label="Command">
+        <button type="submit" aria-label="Send">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+      </form>
+    </section>
+
+    <section class="markets" id="markets">
+      <div class="card">
+        <p class="label">S&amp;P 500</p>
+        <p class="value">—</p>
+        <p class="label">NO DATA FEED</p>
+      </div>
+      <div class="card">
+        <p class="label">NASDAQ</p>
+        <p class="value">—</p>
+        <p class="label">NO DATA FEED</p>
+      </div>
+    </section>
+
+    <section id="watchlist">
+      <h2>WATCHLIST</h2>
+      <div class="tabs" id="tabs"></div>
+      <div class="card detail">
+        <div class="row">
+          <strong id="sym"></strong>
+          <span class="chip">MONITORING</span>
+        </div>
+        <p class="label">Selected market asset</p>
+        <div class="row line">
+          <span class="label">DATA CONNECTION</span>
+          <strong>NOT CONNECTED</strong>
+        </div>
+      </div>
+    </section>
+
+    <section id="systems">
+      <h2>SYSTEMS</h2>
+      <div class="card systems" id="systemsList"></div>
+    </section>
+  </main>
+
+  <nav class="nav">
+    <a href="#top" aria-label="Dashboard"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a>
+    <a href="#markets" aria-label="Markets"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M4 20V14M9 20V10M14 20v-7M19 20V6M4 11l5-4 5 3 6-6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></a>
+    <a href="#watchlist" aria-label="Watchlist"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="3" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a>
+    <a href="#systems" aria-label="Systems"><svg viewBox="0 0 24 24" width="20" height="20"><rect x="5" y="7" width="14" height="12" rx="3" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 3v4M9.5 12v1.5M14.5 12v1.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></a>
+  </nav>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
